@@ -9,9 +9,9 @@
   "main": "./dist/server.js",
   "packageManager": "pnpm@9.15.4",
   "scripts": {
-    "build": "node init && bash scripts/build.sh",
-    "start": "node init && node ./dist/server.js",
-    "dev": "node init && nodemon",
+    "build": "bash scripts/build.sh",
+    "start": "node ./dist/server.js",
+    "dev": "nodemon",
     "format": "prettier --write \"src/**/*.ts\"",
     "lint": "eslint \"src/**/*.{ts,js}\" --quiet",
     "create:module": "node ./scripts/createModule.js",
